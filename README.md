@@ -19,7 +19,7 @@ Document everything worth repeating.
 ## Active experiments
 
 - Greenhouse climate automation
-- Raspberry Pi / ESP32 / IoT
+- ESP32 / Raspberry Pi / IoT
 - Edge runtime and telemetry
 - Computer vision for greenhouse monitoring
 - Android / OCR utilities
@@ -35,15 +35,15 @@ Public standards, templates, and operating model for the Logline engineering jou
 
 https://github.com/hmtt3104-blip/logline-foundation
 
-### Greenhouse AI
+### Greenhouse Firmware
 
-**logline-greenhouse-ai**
+**logline-greenhouse-firmware**
 
-Raspberry Pi greenhouse climate monitoring prototype with Flask dashboard, camera stream, OpenCV person detection, Telegram alert hooks, and mock sensor API.
+Sanitized ESP32-S3 dual-zone greenhouse firmware experiment for relay-based vent control, local configuration, and hardware safety documentation.
 
-https://github.com/hmtt3104-blip/logline-greenhouse-ai
+https://github.com/hmtt3104-blip/logline-greenhouse-firmware
 
-Status: `Prototype / Sanitized public export`
+Status: `Prototype / Sanitized public export / Not production-ready`
 
 ### Greenhouse Edge
 
@@ -52,6 +52,16 @@ Status: `Prototype / Sanitized public export`
 Sanitized Raspberry Pi edge runtime experiments for greenhouse climate telemetry, MQTT ingestion, HTTP dispatch, and systemd supervision.
 
 https://github.com/hmtt3104-blip/logline-greenhouse-edge
+
+Status: `Prototype / Sanitized public export`
+
+### Greenhouse AI
+
+**logline-greenhouse-ai**
+
+Raspberry Pi greenhouse climate monitoring prototype with Flask dashboard, camera stream, OpenCV person detection, Telegram alert hooks, and mock sensor API.
+
+https://github.com/hmtt3104-blip/logline-greenhouse-ai
 
 Status: `Prototype / Sanitized public export`
 
@@ -72,8 +82,9 @@ Public repositories do not include live secrets, production configs, private IP 
 Logline is early, but the public structure is active:
 
 - Foundation standards are being built.
-- Greenhouse AI is published as a sanitized public export.
+- Greenhouse Firmware is published as a sanitized public export.
 - Greenhouse Edge is published as a sanitized public export.
+- Greenhouse AI is published as a sanitized public export.
 
 ## Notes
 
